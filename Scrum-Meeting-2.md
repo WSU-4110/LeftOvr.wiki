@@ -1,0 +1,3 @@
+-We went over a logo 
+-We confirmed the name and logo
+-The application would be called LeftOvr and the logo would basically be a bag to symbolize meals, with arrows going around to symbolize the social norm of donations.
