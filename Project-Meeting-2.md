@@ -1,0 +1,4 @@
+-We discussed the creation of the UML use case diagram.
+-We decided to add a timer to when customers can place a meal so that everyone gets 1 meal per 24 hours
+-We started talking about using proper documentation
+-We tasked out issues and increased production of the web application
