@@ -1,4 +1,3 @@
-![](Welcome-1.jpg)
 # Welcome to the LeftOvr wiki! 
 
 Here you will find details about our meetings. 
