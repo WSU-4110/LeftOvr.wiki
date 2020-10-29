@@ -1,7 +1,7 @@
 # Welcome to the LeftOvr wiki!  ❤️ 
 # 🍗 🍕 🍳  🍚 🍸 🍎 🍪 🍯 🍵 🍨 🍜 🍣 🍰 🍥 🥮 🥧 
 ###  Here you will find details about our meetings. 
-##Project 1: Sprint 1 
+## Project 1: Sprint 1 
 ###### Meetings List 😮  :
      * Project Meeting 1
      * Project Meeting 2
