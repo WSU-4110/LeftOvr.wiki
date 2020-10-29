@@ -4,7 +4,7 @@
 <br>Attendees: Djon, Susanna, Omari, Fahmida
 ***
 ### Meeting information 
-* choose architecture style
+* chose architecture style
 * Created mvc diagram 
 * discussed which part goes under view, model, and controller
 * discussed alternative styles
