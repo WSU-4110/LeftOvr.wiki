@@ -1,7 +1,7 @@
-# Welcome to the LeftOvr wiki! 
-> Here you will find details about our meetings.
-## Project 1: Sprint 1
-  ##### Meetings List:
+# Welcome to the LeftOvr wiki! :heart:
+> Here you will find details about our meetings. 🥇 
+## Project 1: Sprint 1 
+  ##### Meetings List 😮  :
      * Project Meeting 1
      * Project Meeting 2
      * Scrum   Meeting 1
@@ -9,10 +9,10 @@
      * Scrum   Meeting 3
 
 ## Project 2: Sprint 2
-##### Meetings List:
+##### Meetings List 😆 :
      * Scrum Meeting 4
      * Scrum Meeting 5
      * Project 2 Meeting 1
 ## Project 3: Sprint 3
-##### Meetings List:
+##### Meetings List 💘  :
      *
