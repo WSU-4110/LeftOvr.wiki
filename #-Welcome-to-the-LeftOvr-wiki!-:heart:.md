@@ -1,4 +1,3 @@
-# Welcome to the LeftOvr wiki! :heart:
 # 🍗 🍕 🍳  🍚 🍸 🍎 🍪 🍯 🍵 🍨 🍜 🍣 🍰 🍥 🥮 🥧 
 ###  Here you will find details about our meetings. 
 ##Project 1: Sprint 1 
