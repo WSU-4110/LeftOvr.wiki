@@ -10,5 +10,5 @@
 * discussed alternative styles
 * viewed previous user case/activity diagrams connected it to the architecture’s component 
 * Set date and time for next project meeting 
-> Next Meeting: Thursday October 29,2020 @ 4:30 pm.
+> Next Meeting: Thursday October 29,2020 @ 1:30 pm.
 ***
