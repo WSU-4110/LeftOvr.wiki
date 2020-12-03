@@ -1,4 +1,3 @@
-# Project 3 Mini-Meetings
 ### Mini-Meeting 1
 > Omari & De'jon on November 22 @ 10:30AM - 12:00AM
 * Discussed database connections and authentications
