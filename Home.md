@@ -1,6 +1,8 @@
 # Welcome to the LeftOvr wiki!  ❤️ 
 # 🍗 🍕 🍳  🍚 🍸 🍎 🍪 🍯 🍵 🍨 🍜 🍣 🍰 🍥 🥮 🥧 
-###  Here you will find details about our meetings. 
+###  This is a list of meetings we have had
+> Mini-Meetings are meetings that didn't include all group members, <br>Mini-meetings tabs include a list of mini-meetings for the specific sprint/project
+### _For further details of the meetings, click through the pages_
 ## Project 1: Sprint 1 
 ###### Meetings List 😮  :
      * Project Meeting 1
