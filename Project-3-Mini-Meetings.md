@@ -16,6 +16,13 @@
 * How things look
 * what still needs to be completed
 * checked if things that are done work
+### Mini-Meeting 4
+> Omari & Fahmida on December 4 from 10 AM-11:50AM
+* Discussed issues about the search bar
+* other pytest/issues that were not committed yet 
+* so, Omari committed it in. 
+
+
 
 
 
