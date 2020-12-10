@@ -1,4 +1,6 @@
 ### Meeting Information:
+> Date: October 26, 2020
+> Time: 8:00PM - 9:00 PM
 * Discussed demo presentation plan 
 * created a list of things that will be included in the second demo based on issues under sprint 2
 * changed some issues
