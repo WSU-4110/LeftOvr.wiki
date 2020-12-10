@@ -1,4 +1,4 @@
-> Date: Septmeber  13, 2020
+> Date: Septmeber  19, 2020
 > Time: 9 - 9:30 PM
 * Had a meeting to discuss the compatibility of django with everyone's device.
 * Set up a database
