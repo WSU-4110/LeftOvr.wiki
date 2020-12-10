@@ -1,4 +1,4 @@
-> Date: September 28, 2020
+> Date: September 20, 2020
 > Time: 7:30 PM - 8:30 PM
 * Discussed the general idea of the web application. 
 * Explained purpose.
