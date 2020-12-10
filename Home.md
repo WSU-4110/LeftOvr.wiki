@@ -6,7 +6,6 @@
 ## Project 1: Sprint 1 
 ###### Meetings List 😮  :
      * Project Meeting 1
-     * Project Meeting 2
      * Scrum   Meeting 1
      * Scrum   Meeting 2
      * Scrum   Meeting 3
