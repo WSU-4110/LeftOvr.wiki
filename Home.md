@@ -14,12 +14,12 @@
 ###### Meetings List 😆 :
      * Scrum Meeting 4
      * Scrum Meeting 5
-     * Project Meeting 3
+     * Project Meeting 2
      * Scrum Meeting 6
-     * Project Meeting 4
+     * Project Meeting 3
 ## Project 3: Sprint 3
 ###### Meetings List 💘  :
-     * Project  Meeting 5
+     * Project  Meeting 4
      * Scrum Meeting 7 
      * Scrum Meeting 8
      * Scrum Meeting 9
