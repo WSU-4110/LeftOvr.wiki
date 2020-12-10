@@ -20,7 +20,9 @@
      * Project Meeting 4
 ## Project 3: Sprint 3
 ###### Meetings List 💘  :
-     * Projecr 3 Meeting 1
-     * Project 3 Mini-Meetings
-     * Project 3 Final Meeting 
+     * Project  Meeting 5
+     * Scrum Meeting 7 
+     * Scrum Meeting 8
+     * Scrum Meeting 9
+     * Final Meeting 
 
