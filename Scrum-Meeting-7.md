@@ -1,4 +1,3 @@
-# Project 3 Meeting 1
 > Date: 11/19/2020 
  Time: 3:00-4:20
 * Discussed issues 
