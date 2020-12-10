@@ -19,7 +19,7 @@
      * Scrum Meeting 7 
      * Scrum Meeting 8
      * Scrum Meeting 9
-     * Final Meeting 
+     * Project Meeting 4
 ## Total Meetings
 #### Scrum Meetings    
 - [x] 9 Total
