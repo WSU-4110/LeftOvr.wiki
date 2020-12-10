@@ -1,4 +1,4 @@
-Date: October 10, 2020
+Date: September 16, 2020
 Time: 8PM - 8:30 PM
 * We went over a logo 
 * We discussed the creation of the UML use case diagram. 
